@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import Image from 'next/image';
 import ProductTable from '@/components/ProductTable';
 import AddProductForm from '@/components/AddProductForm';
 import EnquiriesPanel from '@/components/EnquiriesPanel';
@@ -196,7 +197,14 @@ export default function DashboardHome() {
       <div className="flex items-center justify-center min-h-[60vh]">
         <div className="w-full max-w-sm">
           <div className="bg-white rounded-2xl shadow-sm border border-gold/10 p-8 text-center">
-            <div className="text-4xl mb-4">🌸</div>
+            <div className="w-16 h-16 mx-auto mb-4 rounded-full overflow-hidden border-2 border-gold/40 shadow-sm relative">
+              <Image
+                src="/images/logo.jpg"
+                alt="Petal Theory Logo"
+                fill
+                className="object-cover"
+              />
+            </div>
             <h2 className="text-xl font-semibold text-charcoal mb-1">
               Petal Theory Dashboard
             </h2>

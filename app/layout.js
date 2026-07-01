@@ -1,4 +1,5 @@
 import { DM_Sans } from 'next/font/google';
+import Image from 'next/image';
 import './globals.css';
 
 const dmSans = DM_Sans({
@@ -21,7 +22,14 @@ export default function DashboardLayout({ children }) {
         <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gold/10">
           <div className="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <span className="text-2xl">🌸</span>
+              <div className="w-9 h-9 rounded-full overflow-hidden border border-gold/30 shadow-sm relative shrink-0">
+                <Image
+                  src="/images/logo.jpg"
+                  alt="Petal Theory Logo"
+                  fill
+                  className="object-cover"
+                />
+              </div>
               <div>
                 <h1 className="font-semibold text-charcoal text-base">
                   Petal Theory

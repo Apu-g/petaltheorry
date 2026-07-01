@@ -24,3 +24,24 @@
 .font-sans {
   font-family: var(--font-sans), 'DM Sans', system-ui, sans-serif;
 }
+
+/* Responsive table scrolling and clean layout */
+.table-row {
+  transition: background-color 0.2s ease;
+}
+.table-row:hover {
+  background-color: rgba(250, 245, 238, 0.6);
+}
+
+/* Custom scrollbars for mobile tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #faf5ee;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9a84c50;
+  border-radius: 3px;
+}
