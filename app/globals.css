@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FAF5EE;
+  --color-cream-dark: #F0E5D3;
+  --color-cream-light: #FDFBF7;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #9A7B2C;
+  --color-gold-light: #F3E5AB;
+  --color-rose: #D85A7F;
+  --color-rose-dark: #A8385B;
+  --color-rose-light: #F7D6E0;
+  --color-sage: #6B8E73;
+  --color-sage-dark: #4A6B52;
+  --color-sage-light: #DDE8DF;
+  --color-charcoal: #242424;
+  --color-charcoal-light: #606060;
+
+  --font-serif: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --font-sans: var(--font-dm-sans), 'DM Sans', system-ui, sans-serif;
+}
+
+/* Dashboard font */
+.font-sans {
+  font-family: var(--font-sans), 'DM Sans', system-ui, sans-serif;
+}
